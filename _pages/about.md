@@ -13,7 +13,7 @@ redirect_from:
 
 🚁 While being a student, I also have been apart of [Texas A&M Vertical Flight Design](https://tamuvfs.org/programs/vfd) for over a year now, where I am on the Autonomous Flight Software subteam.
 
-🚀 I was also apart of (SPURS)[https://aggiesat.tamu.edu/spurs/], where I was a team-member for over a year and a team-lead for one semester.
+🚀 I was also apart of [SPURS](https://aggiesat.tamu.edu/spurs/), where I was a team-member for over a year and a team-lead for one semester.
 
 A data-driven personal website
 ======
