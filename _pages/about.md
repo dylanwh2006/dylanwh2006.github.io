@@ -7,9 +7,13 @@ redirect_from:
   - /about.html
 ---
 
-🏫 I am an Undergraduate Electrical Engineer at Texas A&M University. I am currently doing a Co-Op at Collins Aerospace in Cedar Rapids, IA!
+🏫 I am an Undergraduate Electrical Engineer at [Texas A&M University](https://www.tamu.edu/index.html). I am currently doing a Co-Op at [Collins Aerospace](https://www.rtx.com/collinsaerospace) in Cedar Rapids, IA!
 
- You can fork [this template](https://github.com/academicpages/academicpages.github.io) right now, modify the configuration and Markdown files, add your own PDFs and other content, and have your own site for free, with no ads!
+📝 I am pursuing a Bachelor's Degree in [ELEN](https://engineering.tamu.edu/electrical/index.html) with minors in [Mathematics](https://artsci.tamu.edu/mathematics/academics/undergraduate/math-minor.html) and [Embedded Systems Integration](https://engineering.tamu.edu/etid/academics/degrees/undergraduate/embedded-systems-integration-minor.html).
+
+🚁 While being a student, I also have been apart of [Texas A&M Vertical Flight Design](https://tamuvfs.org/programs/vfd) for over a year now, where I am on the Autonomous Flight Software subteam.
+
+🚀 I was also apart of (SPURS)[https://aggiesat.tamu.edu/spurs/], where I was a team-member for over a year and a team-lead for one semester.
 
 A data-driven personal website
 ======
