@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Your Name / Site Title"
+title                    : "Dylan's Homepage"
 title_separator          : "-"
 name                     : &name "Dylan White"
 description              : &description "My Website"   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -28,7 +28,7 @@ author:
   pronouns         : # example: "she/her"  
   bio              : "Electrical Engineer with passions for Aircraft Avionics, Autonomous Software, UAS & Space Systems"
   location         : "College Station, Texas"
-  employer         : "Red Brick University"
+  employer         : "Collins Aerospace"
   uri              : # URL
   email            : "dylanwh2006@gmail.com" 
 
