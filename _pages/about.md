@@ -7,6 +7,8 @@ redirect_from:
   - /about.html
 ---
 
+<img src="/images/homepage.jpg" alt="Description" style="float:right; width:300px; max-width:40%; margin:0 0 15px 20px;">
+
 🏫 I am an Undergraduate Electrical Engineer at [Texas A&M University](https://www.tamu.edu/index.html). I am currently doing a Co-Op at [Collins Aerospace](https://www.rtx.com/collinsaerospace) in Cedar Rapids, IA!
 
 📝 I am pursuing a Bachelor's Degree in [ELEN](https://engineering.tamu.edu/electrical/index.html) with minors in [Mathematics](https://artsci.tamu.edu/mathematics/academics/undergraduate/math-minor.html) and [Embedded Systems Integration](https://engineering.tamu.edu/etid/academics/degrees/undergraduate/embedded-systems-integration-minor.html).
@@ -14,8 +16,6 @@ redirect_from:
 🚁 While being a student, I also have been apart of [Texas A&M Vertical Flight Design](https://tamuvfs.org/programs/vfd) for over a year now, where I am on the Autonomous Flight Software subteam.
 
 🚀 I was also apart of [SPURS](https://aggiesat.tamu.edu/spurs/), where I was a team-member for over a year and a team-lead for one semester.
-
-<p style="text-align:center;"><img src="/images/homepage.jpg" alt="Description" width="400"></p>
 
 What I do
 ======
