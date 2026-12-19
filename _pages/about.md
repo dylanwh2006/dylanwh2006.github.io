@@ -15,6 +15,8 @@ redirect_from:
 
 🚀 I was also apart of [SPURS](https://aggiesat.tamu.edu/spurs/), where I was a team-member for over a year and a team-lead for one semester.
 
+<p style="text-align:center;"><img src="/images/homepage.jpg" alt="Description" width="400"></p>
+
 What I do
 ======
 I am very passionate about advancing the future of mankind with the power of autonomous systems, aircraft, and other facets of the electrical world like controls, RF, and antennas. I enjoy creating and dissecting complex systems through design, test, and fabrication. I have a strong interest for systems engineering, and making certain that hardware and software components integrate seamlessly and operate reliably under real-world conditions. My goal is to contribute to the design of next-generation hardware and software that will enable humans to navigate and conquer the highest-stakes missions on Earth and beyond. 
