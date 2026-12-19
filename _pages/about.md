@@ -23,7 +23,7 @@ I am very passionate about advancing the future of mankind with the power of aut
 
 **Selected Projects**
 ======
-**Autonomous Hexacopter Flight Software (ROS 2)**
+**Autonomous Hexacopter Flight Software**
 
 <img src="/images/drone_pic.jpg" alt="Description" style="float:right; width:300px; max-width:40%; margin:0 0 15px 20px;">
 
