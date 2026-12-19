@@ -25,24 +25,19 @@ I am very passionate about advancing the future of mankind with the power of aut
 ======
 **Autonomous Hexacopter Flight Software (ROS 2)**
 
+<img src="/images/drone_pic.jpg" alt="Description" style="float:right; width:300px; max-width:40%; margin:0 0 15px 20px;">
+
 Developed ROS 2 flight software in Python for the Texas A&M Vertical Flight Design team, integrating ArduPilot, MAVROS, and computer vision on an NVIDIA Jetson for autonomous navigation and payload delivery - placing 8th nationally at VFS DBVF 2026, with upcoming builds targeting both VFS DBVF and SUAS 2027! [See full details on my Portfolio →]
 
 **High-Power Rocket Avionics and Electrical Power Systems**
+
+<img src="/images/rocket.jpg" alt="Description" style="float:right; width:300px; max-width:40%; margin:0 0 15px 20px;">
 
 Led a 5-engineer subteam designing avionics schematics, power budgets and calculations, component trade studies, and safe pyrotechnic deployment practices for Level 1 high-power rocket - while planning the PCB layout and architecture roadmap for the next-generation Level 2 high-power rocket. [See full details on my Portfolio →]
 
 **FPGA Combination Lock FSM**
 
+<img src="/images/verilog_pic.png" alt="Description" style="float:right; width:300px; max-width:40%; margin:0 0 15px 20px;">
+
 Designed and verified a digital combination lock Finite State Machine in Verilog using Xilinx Vivado, complete with brute-force combination analysis and a self-checking testbench. [See full details on my Portfolio →]
 
-
-
-
-
-
-
-
-
-For more info
-------
-More info about configuring Academic Pages can be found in [the guide](https://academicpages.github.io/markdown/), the [growing wiki](https://github.com/academicpages/academicpages.github.io/wiki), and you can always [ask a question on GitHub](https://github.com/academicpages/academicpages.github.io/discussions). The [guides for the Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/configuration/) (which this theme was forked from) might also be helpful.
