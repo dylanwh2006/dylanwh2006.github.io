@@ -23,11 +23,11 @@ I am very passionate about advancing the future of mankind with the power of aut
 
 **Selected Projects**
 ======
-**Autonomous Hexacopter Flight Software**
+**Autonomous Multi-Rotor UAS Flight Software**
 
 <img src="/images/drone_pic.jpg" alt="Description" style="float:right; width:300px; max-width:40%; margin:0 0 15px 20px;">
 
-Developed ROS 2 flight software in Python for the Texas A&M Vertical Flight Design team, integrating ArduPilot, MAVROS, and computer vision on an NVIDIA Jetson for autonomous navigation and payload delivery - placing 8th nationally at VFS DBVF 2026, with upcoming builds targeting both VFS DBVF and SUAS 2027! [See full details on my Portfolio →]
+Developed ROS 2 flight software in Python for the Texas A&M Vertical Flight Design team, tested across quadcopters and hexacopters and integrating ArduPilot, MAVROS, and computer vision on an NVIDIA Jetson for autonomous navigation and payload delivery - placing 8th nationally at VFS DBVF 2026, with upcoming builds targeting both VFS DBVF and SUAS 2027! [See full details on my Portfolio →]
 
 **High-Power Rocket Avionics and Electrical Power Systems**
 
