@@ -11,20 +11,17 @@ main:
   - title: "My Life"
     url: /publications/
 
-  - title: "Talks"
+  - title: "Resume"
     url: /talks/    
 
-  - title: "Teaching"
+  - title: "Education"
     url: /teaching/    
+
+  - title: "Experience"
+    url: /year-archive/
     
   - title: "Portfolio"
     url: /portfolio/
         
-  - title: "Blog Posts"
-    url: /year-archive/
-    
-  - title: "CV"
+  - title: "What I'm Building Toward"
     url: /cv/
-    
-  - title: "Guide"
-    url: /markdown/
